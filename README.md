@@ -197,7 +197,7 @@ For each run, the pipeline:
 | Resource | Link |
 |---|---|
 | PhysicsNeMo crash example | [github.com/NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo/tree/main/examples/structural_mechanics/crash) |
-| OpenRadioss | [github.com/OpenRadioss/OpenRadioss](https://github.com/OpenRadioss/OpenRadioss) |
+| OpenCourant | [github.com/OpenCourant/OpenCourant](https://github.com/OpenCourant/OpenCourant) |
 | OpenRadioss Bumper Beam example | [openradioss.atlassian.net](http://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/11075585/Bumper+Beam) |
 | Vortex-Radioss | [github.com/Vortex-CAE/Vortex-Radioss](https://github.com/Vortex-CAE/Vortex-Radioss) |
 | Pre-generated dataset (Hugging Face) | [AIRBORNEPANDA/BumperBeamCrashExample](https://huggingface.co/datasets/AIRBORNEPANDA/BumperBeamCrashExample) |
